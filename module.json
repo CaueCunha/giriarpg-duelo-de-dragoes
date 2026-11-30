@@ -2,7 +2,7 @@
   "id": "duelo-de-dragoes",
   "title": "T20 Giria - Duelo de Dragões (Campanha)",
   "description": "Importa cada revista de Duelo de Dragões (Revista Tormenta20 #1–20) para o mundo: ameaças, parceiros, tabelas, macros, diários e handouts, com as automações da campanha.",
-  "version": "0.21.5",
+  "version": "0.21.6",
   "authors": [
     {
       "name": "Cauê"
@@ -27,9 +27,9 @@
     "scripts/main.mjs"
   ],
   "socket": true,
-  "url": "https://github.com/CaueCunha/giriarpg-duelo-de-dragoes",
-  "manifest": "https://raw.githubusercontent.com/CaueCunha/giriarpg-duelo-de-dragoes/main/module.json",
-  "download": "https://raw.githubusercontent.com/CaueCunha/giriarpg-duelo-de-dragoes/main/duelo-de-dragoes.zip",
+  "url": "https://github.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha",
+  "manifest": "https://raw.githubusercontent.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha/main/module.json",
+  "download": "https://raw.githubusercontent.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha/main/duelo-de-dragoes.zip",
   "packs": [
     {
       "name": "geral-macros",
