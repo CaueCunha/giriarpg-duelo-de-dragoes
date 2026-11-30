@@ -27,9 +27,9 @@
     "scripts/main.mjs"
   ],
   "socket": true,
-  "url": "https://github.com/CaueCunha/giriarpg-duelo-de-dragoes",
-  "manifest": "https://raw.githubusercontent.com/CaueCunha/giriarpg-duelo-de-dragoes/main/module.json",
-  "download": "https://raw.githubusercontent.com/CaueCunha/giriarpg-duelo-de-dragoes/main/duelo-de-dragoes.zip",
+  "url": "https://github.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha",
+  "manifest": "https://raw.githubusercontent.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha/main/module.json",
+  "download": "https://raw.githubusercontent.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha/main/duelo-de-dragoes.zip",
   "packs": [
     {
       "name": "geral-macros",

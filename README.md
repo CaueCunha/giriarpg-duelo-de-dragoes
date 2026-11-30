@@ -10,7 +10,7 @@ Feito para **Foundry v14 + sistema Tormenta20 1.6.x** (declara compatibilidade a
 
 Em **Configuração > Módulos > Instalar Módulo**, cole no campo **URL do Manifesto**:
 
-`https://raw.githubusercontent.com/CaueCunha/giriarpg-duelo-de-dragoes/main/module.json`
+`https://raw.githubusercontent.com/CaueCunha/t20-giria-duelo-de-dragoes-campanha/main/module.json`
 
 Cada melhoria publicada sobe a versão; na lista de módulos aparece **Atualizar**. Depois de atualizar, reimporte só a revista que mudou.
 
